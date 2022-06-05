@@ -11,6 +11,3 @@
 
 # Live Website Link
 Placeholder
-
-## Purpose:
-- Connecting local foodbanks with their community
