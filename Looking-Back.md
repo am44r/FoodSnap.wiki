@@ -38,3 +38,7 @@ Hosting had a few problems. One of the files were conflicting with the ``npm run
 ## UI Designs
 Although we were going to use Adobe, those products were paid and we ran out of free trial. So instead, we used Figma Student. These UI designs, different from the website due to implementation and color scheme changes, can be found on our google drive link.      
 https://drive.google.com/drive/folders/1CKw5oH6AVZ16pbX5EhdtrpHUw2A7msHt?usp=sharing    
+
+## Outreach Emails    
+We did plan on contacting foodbanks and we did. We emailed a few of them in Mississuaga. The email can be found below.       
+<img width="497" alt="skdjfskjf" src="https://user-images.githubusercontent.com/87737710/172173727-59bd9c5d-018d-41cc-a382-e926ccea9549.png">    
