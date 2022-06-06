@@ -44,4 +44,11 @@ We did plan on contacting foodbanks and we did. We emailed a few of them in Miss
 <img width="497" alt="skdjfskjf" src="https://user-images.githubusercontent.com/87737710/172173727-59bd9c5d-018d-41cc-a382-e926ccea9549.png">  
 
 ## Complete and working web application    
-To the best of our abilities, we have delivered a working web app. Although a few obstacles occurred, the app works.  
+To the best of our abilities, we have delivered a working web app. Although a few obstacles occurred, the app works.    
+
+# Assumptions
+## Google Lighthouse    
+We assumed that Google Lighthouse would deem our app optimized, but unfortunately this was not the case.    
+
+## Foodbank Cooperation    
+We assumed that the food banks will cooperate with us and provide us with their information. This was the case for the planning phase, where we made contact with the managers. We also attending video calls discussing our plans. Unfortunately, they haven't answered our recent emails; therefore, our info on the home page involving inventory is not authentic.    
