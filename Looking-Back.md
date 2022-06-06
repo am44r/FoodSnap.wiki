@@ -17,6 +17,15 @@ I planned on implementing a working aesthetic navbar. I implemented this by crea
 
 
 ## Rahul
+**Authentication**     
+When beginning the project, I planned on food bank managers being able to create and login to their accounts in order to update their foodbank's needs. I successfully implemented this through using Firebase and useState(). I was able to create valid food bank accounts through using a vlaid email, password, and a pin. In order to login the user can use the valid email and pasword to access their account.         
+
+**Sign up**    
+In order to sign up, a user has to enter a valid email, password, confirm password, and a pin. The inbuilt firebase function    ``createUserWithEmailAndPassword()`` validates if the  email is valid and if an account already exists with that email. I created two input fields for password and confirm password to validate the account. In order to avoid any user to register as a food bank we created a pin where if it matches the one stored in the firestore database the account is successfully created. If the pin is incorrect, the passwords do not match, or the email is invalid an error message will be outputted on the UI. These error messages are custom to the specific error being thrown.    
+
+**Login**    
+In order to login into the food bank , the user has to enter the email and password they inputted to create the account. The inbuilt firebase function `` signInWithEmailAndPassword()``  checks if the account exists otherwise throws an error if the email or password is incorrect.
+
 ## Rayyan
 
 # Quality Assurance
