@@ -41,4 +41,7 @@ https://drive.google.com/drive/folders/1CKw5oH6AVZ16pbX5EhdtrpHUw2A7msHt?usp=sha
 
 ## Outreach Emails    
 We did plan on contacting foodbanks and we did. We emailed a few of them in Mississuaga. The email can be found below.       
-<img width="497" alt="skdjfskjf" src="https://user-images.githubusercontent.com/87737710/172173727-59bd9c5d-018d-41cc-a382-e926ccea9549.png">    
+<img width="497" alt="skdjfskjf" src="https://user-images.githubusercontent.com/87737710/172173727-59bd9c5d-018d-41cc-a382-e926ccea9549.png">  
+
+## Complete and working web application    
+To the best of our abilities, we have delivered a working web app. Although a few obstacles occurred, the app works.  
