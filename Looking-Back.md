@@ -32,4 +32,9 @@ This was an absolute pain. Most of the problems were occurring due the the ``pac
 
 
 # Hosting
-Hosting had a few problems. One of the files were conflicting with the ``npm run build`` command. Fortunately I fixed them and got the website hosted on cloudflare for zero charge.
+Hosting had a few problems. One of the files were conflicting with the ``npm run build`` command. Fortunately I fixed them and got the website hosted on cloudflare for zero charge.    
+
+# Deliverables
+## UI Designs
+Although we were going to use Adobe, those products were paid and we ran out of free trial. So instead, we used Figma Student. These UI designs, different from the website due to implementation and color scheme changes, can be found on our google drive link.      
+https://drive.google.com/drive/folders/1CKw5oH6AVZ16pbX5EhdtrpHUw2A7msHt?usp=sharing    
