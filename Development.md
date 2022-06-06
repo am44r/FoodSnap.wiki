@@ -39,7 +39,7 @@ We created design UI and color schemes and logos. To share these files amongst e
 **Quality Assurance**   
 - Created mock accounts by using random emails and passwords.
 - Tested the login and sign up pages to throw corresponding errors when needed.
-- Routed the sign up and login pages to cor
+- Routed the sign up and login pages to corresponding landing pages.
 
 
 ## Rayyan
