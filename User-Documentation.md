@@ -1,5 +1,5 @@
 # 1.1 - Install
-This is a web application. The users do not have to install anything unless they wish to edit or reuse the code. A link is provided to the website for use.
+This is a web application. The users do not have to install anything unless they wish to edit or reuse the code. A link is provided [foodsnap.pages.dev](https://foodsnap.pages.dev/)
 
 # 1.2 - Landing Page/Home
 <img src="https://user-images.githubusercontent.com/87737710/172072994-ffcb3109-20fb-4f0f-8818-43596fc15304.png" width="800" height="400">
@@ -12,6 +12,8 @@ This is the landing page. When a user first clicks the link, this is the page th
 This is the location pages where users can find the foodbanks on google maps. We have different colored markers for each bank. Also, the first time the user clicks this page, they will be asked to allow location services. This will put a house marker on the map, allowing users to compare the distances from home. The 3 floating blocks holding information of each foodbanks are buttons that redirect the user to the website of the foodbank itself.    
 
 # 1.4 - FAQ
+![276](https://user-images.githubusercontent.com/87737710/172095323-047cd1b4-b229-4575-a059-9ff579805c4c.png)
+This is the FAQ page where users can find the answers to frequently asked questions about us, the devs, or about FoodSnap!
 
 
 
@@ -19,7 +21,16 @@ This is the location pages where users can find the foodbanks on google maps. We
 
 
 
-# 1.6 - Login/Signup Page    
+# 1.6 - Login/Signup Page   
+ 
+![277](https://user-images.githubusercontent.com/87737710/172095790-eeca6953-223f-44f3-8bfa-1c61aec5d654.png)
+![278](https://user-images.githubusercontent.com/87737710/172095849-17312e23-32e5-4619-8dc4-0afeb9093188.png)    
+This is the signup page where users can login    
+
+![279](https://user-images.githubusercontent.com/87737710/172096158-2d5c7585-3d2e-44d5-acc3-34bc012da166.png)
+![280](https://user-images.githubusercontent.com/87737710/172096212-91ab387f-63c1-4a1b-bbd5-1bfa6a73705c.png)    
+This is the login page where the user can either login or browse as a guest    
+
 
 
 
