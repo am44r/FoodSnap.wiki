@@ -15,10 +15,13 @@ I planned on having a Realtime updating page where inventory will be live. I suc
 We constantly checked the UI for mobile and desktop, making sure that they looked proper and worked well. We made sure to look back on fixes and bugs that friends pointed out.
 
 ![284](https://user-images.githubusercontent.com/87737710/172100664-fcce39ef-5158-4491-be60-07cf92b60eac.png)
+## Color Scheme
+![Colour Scheme FoodSnap](https://user-images.githubusercontent.com/87737710/172101080-957f945d-6e53-4413-8f34-3c43a8643fce.png)
 
 
 # Merging Tests
 This was an absolute pain. Most of the problems were occurring due the the ``package.json``. We had different packages installed for different needs but merging them all into one branch created problems. Fortunately they were all fixed. Manually installing them did the trick.
+
 
 # Hosting
 Hosting had a few problems. One of the files were conflicting with the ``npm run build`` command. Fortunately I fixed them and got the website hosted on cloudflare for zero charge.
