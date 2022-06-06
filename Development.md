@@ -1,6 +1,6 @@
 # File Sharing
 ## Github
-We predominantly used Github to share files and keep track of version controls. Below is the main page of the repository we used to push and pull code and changes.
+We predominantly used Github to share files and keep track of version controls. We all learned how to push and pull and commit on Github. At the end, Amaar was in charge of deploying and merging all the final code that both Rahul and Rayyan pushed to the main branch. Below is the main page of the repository we used to push and pull code and changes. 
 ![275](https://user-images.githubusercontent.com/87737710/172073715-6274b28a-277b-46d9-bd2c-353c42968b13.png)    
 
 ## Gmail & Drive
