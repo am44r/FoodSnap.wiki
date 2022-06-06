@@ -33,11 +33,19 @@ We created design UI and color schemes and logos. To share these files amongst e
 ## Rayyan
 **Planning**    
 
+-Created UI designs for designated parts of the project
+-Learned necessary skills and knowledge prior to starting my parts of the project, pertaining to languages and databases, to ensure project could be -approached with sufficient knowledge to be completed
+-
 
 **Development**    
 
+-Used UI designs to gage how my parts of the project will be constructed and how flexible my actual project can be in similarity to the original UI designs
+-Developed FAQ and Contact  page as well as Local Food Banks page which was later merged in with location page
+-Utilized React and CSS to allow for responsive and well animated web pages
+-Used Firebase to store all inquiries submitted on contact page
 
 **Quality Assurance** 
 
-
+-Tested Firebase and contact page to ensure it was working together 
+-Reached out to group members to seek advice on how my parts of the project can be improved and vice versa 
  
