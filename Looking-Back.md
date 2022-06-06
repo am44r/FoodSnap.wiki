@@ -54,7 +54,9 @@ This was an absolute pain. Most of the problems were occurring due the the ``pac
 
 
 # Hosting
-Hosting had a few problems. One of the files were conflicting with the ``npm run build`` command. Fortunately I fixed them and got the website hosted on cloudflare for zero charge.    
+Hosting had a few problems. One of the files were conflicting with the ``npm run build`` command. Fortunately I fixed them and got the website hosted on cloudflare for zero charge    
+<img width="682" alt="lidfhjkbdf" src="https://user-images.githubusercontent.com/87737710/172185469-5129ee40-968a-4299-aa2a-af3e251bc58c.png">        
+
 
 # Deliverables
 ## UI Designs
