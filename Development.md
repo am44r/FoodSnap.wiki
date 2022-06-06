@@ -36,6 +36,7 @@ We created design UI and color schemes and logos. To share these files amongst e
 - Created UI designs for designated parts of the project
 - Learned necessary skills and knowledge prior to starting my parts of the project, pertaining to languages and databases, to ensure project could be approached with sufficient knowledge to be completed
 - Emailed food banks to see if they are interested in our project and if they believe if it is innovative/purposeful  
+
 **Development**    
 
 - Used UI designs to gage how my parts of the project will be constructed and how flexible my actual project can be in similarity to the original UI designs
