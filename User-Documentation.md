@@ -18,6 +18,9 @@ This is the FAQ page where users can find the answers to frequently asked questi
 
 
 # 1.5 - Contact/info page
+![281](https://user-images.githubusercontent.com/87737710/172096842-e83ee664-0fc1-4b01-b7a2-758aecf6c8a3.png)
+![282](https://user-images.githubusercontent.com/87737710/172096868-61dcfc56-3406-40e0-9a63-1d1b0983f760.png)    
+This is where users can directly contact the devs about anything including bugs and updates!
 
 
 
