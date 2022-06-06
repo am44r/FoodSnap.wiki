@@ -28,6 +28,16 @@ In order to login into the food bank , the user has to enter the email and passw
 
 ## Rayyan
 
+**Contact Page**
+Upon starting the project, I wanted to be able to use a contact page where when a user submits an inquiry, the inquiry automatically gets sent to our FoodSnap email. However, the library required “SMTPjs” was no longer working in the same manner that it had previously been working which required me to find an alternative way of receiving and replying to emails. To resolve this issue, I looked into Firebase. Through Firebase, I was able to store inquiry information sent in by users and reply accordingly. Furthermore, the contact page replies with alerts upon hitting submit message informing the user whether or not the email has been sent, depending on if the required fields for the contact form have been filled accordingly. Otherwise, an alert will given informing the user the form has not been filled appropriately or if the inputted email information is incorrect. 
+
+**Frequently Asked Questions**
+When starting our project, it was clear to us that user’s who initially use our website will have many questions as to how it works and who the creators are. So I created an interactable FAQ dropdown menu where the menu itself drops down and shows all the questions on click, and then each answer is shown when each question is clicked. This required multiple functions to be used for this single page which definitely proved to be one of the most difficult parts of this project for me. 
+
+**Local Food Banks Page**
+Initially, we wanted users to be able to go on our website, and be able to find any food banks that are located near them, and then be able to visit the desired food banks website. Using interactable pngs of each food bank’s logo, I was able to complete this task. However, upon nearing completion of this project, we noticed the redundancy between this page and the abilities of Location Services page and we decided to merge the two concepts together.
+
+
 # Quality Assurance
 We constantly checked the UI for mobile and desktop, making sure that they looked proper and worked well. We made sure to look back on fixes and bugs that friends pointed out.
 
