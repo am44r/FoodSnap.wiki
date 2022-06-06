@@ -4,6 +4,9 @@ This is where we've looked backed on our objectives and generate conclusions for
 ## Amaar
 **Location Services**     
 In the beginning, I planned on allowing users to give permission for location services. This was to populate an icon on the map, showing their location compared to the foodbanks in the community. I successfully did this by using ``HTML Geolocation API`` and ``Google Maps API``. Combining both, I was able to set a marker on the map for the users location.
+
+**Ability to Use Inventory Buttons when Logged in**
+I planned on only allowing managers to manage the inventory for obvious reasons. I implemented this by using ``firebase.auth();`` and checking if the ``user`` property is ``null`` or not. Depending the the result, the statements would return a string. This string was used as a ``className`` which could be edited in ``CSS``.    
     
 **Realtime food updates**    
 I planned on having a Realtime updating page where inventory will be live. I successfully implemented this by using Firebase and UseState. I was able to take ``snapshots`` of the database values and constantly update them every second.    
