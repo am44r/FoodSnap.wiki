@@ -6,7 +6,15 @@ This is where we've looked backed on our objectives and generate conclusions for
 In the beginning, I planned on allowing users to give permission for location services. This was to populate an icon on the map, showing their location compared to the foodbanks in the community. I successfully did this by using ``HTML Geolocation API`` and ``Google Maps API``. Combining both, I was able to set a marker on the map for the users location.
     
 **Realtime food updates**    
-I planned on having a Realtime updating page where inventory will be live. I successfully implemented this by using Firebase and UseState. I was able to take ``snapshots`` of the database values and constantly update them every second.
+I planned on having a Realtime updating page where inventory will be live. I successfully implemented this by using Firebase and UseState. I was able to take ``snapshots`` of the database values and constantly update them every second.    
+
+**Privacy**    
+I planned on typing out my own privacy terms but I used a free service instead. This website took in my parameters and generated a page that includes privacy terms for all of them. https://www.termsfeed.com/live/0e4de4cc-a45c-4a83-a952-746cc14482d2    
+
+**Navbar**    
+I planned on implementing a working aesthetic navbar. I implemented this by creating a separate JS file that included all the links. After that I mapped through that array of links to display them one by one. I also used our color scheme to match the rest of the pages. The buttons turn orange when the user hovers on it.    
+<img width="751" alt="13" src="https://user-images.githubusercontent.com/87737710/172170536-c1fa6bbe-283a-4ab5-9f34-b08bef9ab0b0.png">    
+
 
 ## Rahul
 ## Rayyan
