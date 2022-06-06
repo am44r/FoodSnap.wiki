@@ -34,7 +34,7 @@ We created design UI and color schemes and logos. To share these files amongst e
 **Planning**    
 
 -Created UI designs for designated parts of the project
--Learned necessary skills and knowledge prior to starting my parts of the project, pertaining to languages and databases, to ensure project could be -approached with sufficient knowledge to be completed
+-Learned necessary skills and knowledge prior to starting my parts of the project, pertaining to languages and databases, to ensure project could be approached with sufficient knowledge to be completed
 
 **Development**    
 
