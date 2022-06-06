@@ -5,7 +5,10 @@ This is a web application. The users do not have to install anything unless they
 <img src="https://user-images.githubusercontent.com/87737710/172072994-ffcb3109-20fb-4f0f-8818-43596fc15304.png" width="800" height="400">
 <img src="https://user-images.githubusercontent.com/87737710/172073009-c11abb25-507d-49bb-8a11-8e2aa2868095.png" width="400" height="500">     
 
-This is the landing page. When a user first clicks the link, this is the page they will see. It has all the main information on the foodbanks inventory. You can call the landing page, the heart of the operation. As managers, they will see a plus or minus button that allows them to increase or decrease their quantities. All users may use the navbar. On mobile devices, users can click the hamburger icon to use the navbar.    
+This is the landing page. When a user first clicks the link, this is the page they will see. It has all the main information on the foodbanks inventory. You can call the landing page, the heart of the operation. As managers, they will see a plus or minus button that allows them to increase or decrease their quantities. All users may use the navbar. On mobile devices, users can click the hamburger icon to use the navbar. In addition, the buttons will only show if the user is logged in as a manager. If not logged in, the user will be unable to see the buttons and change the inventory.    
+  
+<img width="695" alt="sjdbfksjdbf" src="https://user-images.githubusercontent.com/87737710/172219101-faae6fa8-0f89-4f17-89df-d4fd1e260c11.png">    
+
 
 # 1.3 - Location Page
 <img src="https://user-images.githubusercontent.com/87737710/172073160-c85a7d48-5258-41c8-97f7-22e4b6cfdbe0.png" width="800" height="400">
