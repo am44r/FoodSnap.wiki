@@ -11,15 +11,18 @@ We created design UI and color schemes and logos. To share these files amongst e
 # WBS Reflections
 ## Amaar
 **Planning**      
-- Helped team work on UI designs. Created playlists for us to learn react and javascript. Collected a list of modules we needed for each page    
+- Helped team work on UI designs. Created playlists for us to learn react and Javascript. Collected a list of modules we needed for each page  
+-  Learned necessary skills and knowledge prior to starting my parts of the project    
 
 **Development**   
-- Developed the main landing page & location page & navbar
+- Developed the main landing page & location page & navbar & privacy
 - Worked on CSS for all those pages above    
 - Used Firestore and Google maps API and HTML Geolocation API to create responsive pages
 
 **Quality Assurance**
-- Worked on routing all pages using react router    
+- Worked on routing all pages using react router     
+- Made sure information was collected and stored Realtime in Firebase.
+- Tested the buttons to make sure the values change when pressed.
 
 ## Rahul
 **Planning**    
