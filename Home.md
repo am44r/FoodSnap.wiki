@@ -12,4 +12,4 @@ Final Project for ICS4U0
 ![270](https://user-images.githubusercontent.com/87737710/172072218-d0ce0a53-9df1-4156-8fe0-d91c399b3309.png)
 
 # Live Website Link
-Placeholder
+[Placeholder](https://foodsnap.pages.dev/)
