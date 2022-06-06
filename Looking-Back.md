@@ -1,0 +1,24 @@
+This is where we've looked backed on our objectives and generate conclusions for them
+
+# Goals
+## Amaar
+**Location Services**     
+In the beginning, I planned on allowing users to give permission for location services. This was to populate an icon on the map, showing their location compared to the foodbanks in the community. I successfully did this by using ``HTML Geolocation API`` and ``Google Maps API``. Combining both, I was able to set a marker on the map for the users location.
+    
+**Realtime food updates**    
+I planned on having a Realtime updating page where inventory will be live. I successfully implemented this by using Firebase and UseState. I was able to take ``snapshots`` of the database values and constantly update them every second.
+
+## Rahul
+## Rayyan
+
+# Quality Assurance
+We constantly checked the UI for mobile and desktop, making sure that they looked proper and worked well. We made sure to look back on fixes and bugs that friends pointed out.
+
+![284](https://user-images.githubusercontent.com/87737710/172100664-fcce39ef-5158-4491-be60-07cf92b60eac.png)
+
+
+# Merging Tests
+This was an absolute pain. Most of the problems were occurring due the the ``package.json``. We had different packages installed for different needs but merging them all into one branch created problems. Fortunately they were all fixed. Manually installing them did the trick.
+
+# Hosting
+Hosting had a few problems. One of the files were conflicting with the ``npm run build`` command. Fortunately I fixed them and got the website hosted on cloudflare for zero charge.
