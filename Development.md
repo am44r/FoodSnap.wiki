@@ -18,6 +18,7 @@ We created design UI and color schemes and logos. To share these files amongst e
 - Developed the main landing page & location page & navbar & privacy
 - Worked on CSS for all those pages above    
 - Used Firestore and Google maps API and HTML Geolocation API to create responsive pages
+- Combined Firebase auth with the buttons on the landing page, ensuring regular users cannot change inventory
 
 **Quality Assurance**
 - Worked on routing all pages using react router     
