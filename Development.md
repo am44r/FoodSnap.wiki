@@ -25,13 +25,22 @@ We created design UI and color schemes and logos. To share these files amongst e
 - Tested the buttons to make sure the values change when pressed.
 
 ## Rahul
-**Planning**    
+
+**Planning**
+- Helped team work on UI designs. Created a calendar to plan the tentative deadlines for the project    
 
 
-**Development**    
+**Development**
+- Developed the login and signup page
+- Worked on all the CSS for the pages mentioned above
+ 
 
 
 **Quality Assurance**   
+- Created mock accounts by using random emails and passwords.
+- Tested the login and sign up pages to throw corresponding errors when needed.
+- Routed the sign up and login pages to cor
+
 
 ## Rayyan
 **Planning**    
