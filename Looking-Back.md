@@ -9,7 +9,7 @@ In the beginning, I planned on allowing users to give permission for location se
 I planned on only allowing managers to manage the inventory for obvious reasons. I implemented this by using ``firebase.auth();`` and checking if the ``user`` property is ``null`` or not. Depending the the result, the statements would return a string. This string was used as a ``className`` which could be edited in ``CSS``.    
     
 **Realtime food updates**    
-I planned on having a Realtime updating page where inventory will be live. I successfully implemented this by using Firebase and UseState. I was able to take ``snapshots`` of the database values and constantly update them every second.    
+I planned on having a Realtime updating page where inventory will be live. I successfully implemented this by using ``Firebase`` and ``UseState``. I was able to take ``snapshots`` of the database values and constantly update them every second.    
 
 **Privacy**    
 I planned on typing out my own privacy terms but I used a free service instead. This website took in my parameters and generated a page that includes privacy terms for all of them. https://www.termsfeed.com/live/0e4de4cc-a45c-4a83-a952-746cc14482d2    
