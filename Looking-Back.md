@@ -22,9 +22,12 @@ I planned on implementing a working aesthetic navbar. I implemented this by crea
 # Quality Assurance
 We constantly checked the UI for mobile and desktop, making sure that they looked proper and worked well. We made sure to look back on fixes and bugs that friends pointed out.
 
-![284](https://user-images.githubusercontent.com/87737710/172100664-fcce39ef-5158-4491-be60-07cf92b60eac.png)
+![284](https://user-images.githubusercontent.com/87737710/172100664-fcce39ef-5158-4491-be60-07cf92b60eac.png)    
+As said above, we gave out website to our friends to test out. Majority of the main functionality was working properly. I used Jest to act as a manager, making sure our buttons worked properly.    
+<img width="317" alt="lkdflkfds" src="https://user-images.githubusercontent.com/87737710/172177381-46441151-0df7-4c4f-b44d-00e4030b190e.png">    
+
 ## Color Scheme
-![Colour Scheme FoodSnap](https://user-images.githubusercontent.com/87737710/172101080-957f945d-6e53-4413-8f34-3c43a8643fce.png)
+![Colour Scheme FoodSnap](https://user-images.githubusercontent.com/87737710/172101080-957f945d-6e53-4413-8f34-3c43a8643fce.png)    
 
 
 # Merging Tests
